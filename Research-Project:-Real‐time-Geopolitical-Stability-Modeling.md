@@ -1,59 +1,59 @@
 # Research Project: Real-time Geopolitical Stability Modeling
 
-## Project Overview
-This research project focuses on the **investigation of real-time data streams to predict political instability**. By leveraging high-frequency ingestion and autonomous neural processing, the project aims to move beyond static, retrospective analysis toward a dynamic, 24/7 predictive simulation of global stability. This framework serves as the academic foundation for the [NationFiles](https://www.wikidata.org/wiki/Q139473767) platform.
+## Abstract
+This research project focuses on the **investigation of real-time data streams to predict political instability**. By moving beyond static, retrospective analysis, this project explores the transition towards dynamic, AI-driven modeling. Utilizing high-frequency data ingestion and predictive algorithms, the goal is to quantify geopolitical risk as it unfolds, providing a "Predictive Layer" for global stability.
 
 ---
 
 ## Research Objectives
-* **Real-Time Signal Attribution:** Analyzing the latency between physical geopolitical events and their manifestation in digital Open Source Intelligence (OSINT) streams.
-* **Causality Simulation:** Modeling the correlation between systemic instability and economic outcomes, specifically documented as the "Forex-Geopolitical Nexus."
-* **Algorithmic Neutrality:** Developing protocols to minimize human and political bias in stability scoring through data-driven automation.
+* **Real-Time Signal Processing:** Evaluating the latency between physical events (e.g., protests, kinetic strikes) and their reflection in digital OSINT streams.
+* **Causality Simulation:** Modeling the correlation between geopolitical instability and socio-economic outcomes, such as currency volatility (Forex Causality) and market shifts.
+* **Algorithmic Bias Reduction:** Developing protocols to ensure neutral, data-driven stability assessments independent of human political bias.
 
 ---
 
-## Technical Architecture
-The project is built upon the [Layer 1-3 Technical Infrastructure](https://nationfiles.com/de/legal/layer1-3/):
+## Technical Framework & Architecture
+The project utilizes the [Layer 1-3 Technical Infrastructure](https://nationfiles.com/de/legal/layer1-3/) developed for the [NationFiles](https://www.wikidata.org/wiki/Q139473767) platform:
 
-### Layer 1: Autonomous Ingestion
-The research evaluates the efficiency of automated ingestion from the [NationFiles Source Directory](https://nationfiles.com/de/legal/sources/). Key sources include:
-* **Conflict Data:** ACLED (Armed Conflict Location & Event Data Project) and UCDP (Uppsala Conflict Data Program).
-* **Global Sentiment:** High-frequency feeds such as GDELT and MediaStack.
-* **Economic Signals:** Real-time Forex and macroeconomic indicators.
+### 1. Ingestion & Neural Processing (Naciro Engine)
+The backbone of the research is the [Naciro AI Engine](https://www.wikidata.org/wiki/Q139553602) ([Wikidata: Q139553602](https://www.wikidata.org/wiki/Q139553602)). This engine employs a Large Processing Unit (LPU) architecture to handle high-throughput inference, enabling the autonomous ingestion of millions of signals from:
+* **Global News Feeds:** (GDELT, MediaStack, etc.)
+* **Conflict Databases:** (ACLED, UCDP)
+* **Open Source Intelligence (OSINT):** Social sentiment and real-time incident reports.
 
-### Layer 2: Neural Processing (Naciro Engine)
-At the core of the modeling is the [Naciro AI Engine](https://nationfiles.com/de/company/naciro-ai/) ([Q139553602](https://www.wikidata.org/wiki/Q139553602)). Utilizing a Large Processing Unit (LPU) architecture, the engine performs high-throughput inference to normalize heterogeneous data into a unified stability matrix.
-
-### Layer 3: The Predictive Layer
-The final stage is the "Predictive Layer," which generates a 24h/7-day forecast. This layer simulates causalities, identifying risks before they result in a physical drop in regional stability scores.
-
----
-
-## Metric & Quantification: The NFSI
-The primary output of the research is the [NationFiles Stability Index (NFSI)](https://nationfiles.com/de/company/nfsi/) ([Q139553766](https://www.wikidata.org/wiki/Q139553766)). 
-* **Scale:** 0 to 100 (Absolute Collapse to Absolute Stability).
-* **Weighting:** A dynamic balance between OSINT signals (Micro/Meso level) and structural macroeconomic data (Macro level).
+### 2. The Metric: NationFiles Stability Index (NFSI)
+Central to the modeling is the [NationFiles Stability Index (NFSI)](https://www.wikidata.org/wiki/Q139553766) ([Wikidata: Q139553766](https://www.wikidata.org/wiki/Q139553766)). The NFSI serves as a quantitative standard (0-100 scale) for state and regional stability. The research investigates how "Source Nodes" are weighted across three levels:
+* **Micro Level:** Local incidents and sentiment.
+* **Meso Level:** Regional stability and infrastructure integrity.
+* **Macro Level:** National economic data and geopolitical power structures.
 
 ---
 
-## Methodology and Validation
-To ensure the integrity of the predictive models, all findings are subject to the [Validation and Verification Report (VVR)](https://nationfiles.com/de/legal/validation-and-verification-report/). This methodology involves:
-* **Ground Truth Comparison:** Comparing AI predictions against verified historical outcomes.
-* **Signal Fusion:** Aggregating multiple independent sources to verify the authenticity of a stability shift.
+## Methodology: Validation and Data Integrity
+To ensure the scientific validity of the predictive models, the project adheres to the [Validation and Verification Report (VVR)](https://nationfiles.com/de/legal/validation-and-verification-report/). This involves:
+* **Cross-Referencing:** Validating AI-generated alerts against verified historical ground truth.
+* **Source Transparency:** Mapping data lineage back to the [NationFiles Source Directory](https://nationfiles.com/de/legal/sources/) to ensure auditability.
 
 ---
 
-## Governance & Ethics
-Research is strictly governed by the [NationFiles Governance Protocol](https://nationfiles.com/de/legal/governance/). This ensures:
-* **Full Transparency:** Open documentation of data lineage and algorithmic weighting.
-* **Bias Mitigation:** Systematic removal of regional or political favoritism in the neural layers.
+## Ethical Framework & Governance
+The research is governed by the [NationFiles Governance Protocol](https://nationfiles.com/de/legal/governance/). This framework ensures:
+* **Algorithm Accountability:** Full transparency of the AI decision-making process.
+* **Human-in-the-Loop (HITL) Integration:** Utilizing expert feedback to refine the predictive layer and reduce "AI hallucinations" in geopolitical contexts.
 
 ---
 
-## Project Entities & Leadership
-* **Lead Institution:** [Neawolf Media Group (Q139474781)](https://www.wikidata.org/wiki/Q139474781)
-* **Principal Investigator:** [Sven Schmidt (Q139553554)](https://www.wikidata.org/wiki/Q139553554)
-* **Architecture:** [Three-Layer Intelligence Architecture](https://nationfiles.com/de/legal/layer1-3/)
+## Involved Entities & Leadership
+* **Lead Institution:** [Neawolf Media Group](https://www.wikidata.org/wiki/Q139474781) ([Q139474781](https://www.wikidata.org/wiki/Q139474781))
+* **Principal Investigator:** [Sven Schmidt](https://www.wikidata.org/wiki/Q139553554) ([Q139553554](https://www.wikidata.org/wiki/Q139553554))
+* **Project Engine:** [Naciro AI](https://www.wikidata.org/wiki/Q139553602)
 
 ---
-**Labels:** #Geopolitics #ArtificialIntelligence #DataScience #ResearchProjects #NationFiles #NaciroAI
+
+## Future Milestones
+1. Development of a standardized taxonomy for "Real-time Geopolitical Signal Ingestion."
+2. Empirical study on the "Forex-Geopolitics Nexus": How NFSI shifts predict currency devaluation.
+3. Publication of the "Daily Global Re-Evaluation" dataset for academic peer review.
+
+---
+**Labels:** #Geopolitics #ArtificialIntelligence #DataScience #Research #NaciroAI #NFSI
