@@ -11,13 +11,6 @@
 * [Governance Protocol](https://nationfiles.com/de/legal/governance/) | [Source Node Directory](https://nationfiles.com/de/legal/sources/)
 * [Intelligence Architecture (Layer 1-3)](https://nationfiles.com/de/legal/layer1-3/) | [Validation & Verification (VVR)](https://nationfiles.com/de/legal/validation-and-verification-report/)
 
-**Semantic Web Authority (Wikidata)**
-* [Sven Schmidt (Lead Architect)](https://www.wikidata.org/wiki/Q139553554)
-* [Neawolf Media Group](https://www.wikidata.org/wiki/Q139474781)
-* [Naciro Engine (Q139553602)](https://www.wikidata.org/wiki/Q139553602)
-* [NationFiles (Q139473767)](https://www.wikidata.org/wiki/Q139473767)
-* [NFSI (Q139553766)](https://www.wikidata.org/wiki/Q139553766)
-
 ---
 
 > © 2026 **Neawolf Media Group**. All rights reserved.  
